@@ -181,6 +181,14 @@
       border: none;
     }
 
+    .button.app-store-button {
+      background: #1d66dc;
+    }
+
+    .button.mobile-discover {
+      display: none;
+    }
+
     .phone-stage {
       display: flex;
       justify-content: center;
@@ -484,6 +492,10 @@
         display: none;
       }
 
+      .button.mobile-discover {
+        display: inline-flex;
+      }
+
       .hero {
         grid-template-columns: 1fr;
         padding-top: 135px;
@@ -545,8 +557,9 @@
         </p>
 
         <div class="actions">
-          <a class="button primary" href="#entdecken">Entdecken</a>
+          <a class="button primary app-store-button" href="https://apps.apple.com/ch/app/me-drop/id6749500895">Für iPhone herunterladen</a>
           <a class="button" href="#funktion">So funktioniert’s</a>
+          <a class="button mobile-discover" href="#entdecken">Entdecken</a>
         </div>
       </div>
 
